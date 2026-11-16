@@ -1,0 +1,87 @@
+{
+  "canvasWidth": 1280,
+  "canvasHeight": 800,
+  "backgroundColor": "#fdf6e3",
+  "layers": [
+    {
+      "id": "l-sky",
+      "name": "天空",
+      "visible": true,
+      "elements": [
+        { "id": "sun", "type": "ellipse", "x": 1010, "y": 80, "width": 150, "height": 150, "angle": 0, "strokeColor": "#e66767", "backgroundColor": "#fbbf24", "fillStyle": "hachure", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.6, "seed": 11, "opacity": 100, "layerId": "l-sky", "strokeSharpness": "round" },
+        { "id": "sun-ray-1", "type": "line", "x": 950, "y": 100, "width": 60, "height": 0, "angle": -0.4, "strokeColor": "#e66767", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.6, "seed": 12, "opacity": 90, "layerId": "l-sky", "strokeSharpness": "round" },
+        { "id": "sun-ray-2", "type": "line", "x": 1190, "y": 100, "width": 60, "height": 0, "angle": 0.4, "strokeColor": "#e66767", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.6, "seed": 13, "opacity": 90, "layerId": "l-sky", "strokeSharpness": "round" },
+        { "id": "sun-ray-3", "type": "line", "x": 1070, "y": 240, "width": 0, "height": 45, "strokeColor": "#e66767", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.6, "seed": 14, "opacity": 90, "layerId": "l-sky", "strokeSharpness": "round" },
+        { "id": "cloud-1a", "type": "ellipse", "x": 130, "y": 90, "width": 170, "height": 70, "angle": 0, "strokeColor": "#8b9dc3", "backgroundColor": "#ffffff", "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.8, "seed": 21, "opacity": 95, "layerId": "l-sky", "strokeSharpness": "round" },
+        { "id": "cloud-1b", "type": "ellipse", "x": 220, "y": 70, "width": 140, "height": 80, "angle": 0, "strokeColor": "#8b9dc3", "backgroundColor": "#ffffff", "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.8, "seed": 22, "opacity": 95, "layerId": "l-sky", "strokeSharpness": "round" },
+        { "id": "cloud-2a", "type": "ellipse", "x": 620, "y": 150, "width": 130, "height": 55, "angle": 0, "strokeColor": "#8b9dc3", "backgroundColor": "#ffffff", "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.8, "seed": 23, "opacity": 90, "layerId": "l-sky", "strokeSharpness": "round" },
+        { "id": "cloud-2b", "type": "ellipse", "x": 690, "y": 135, "width": 110, "height": 65, "angle": 0, "strokeColor": "#8b9dc3", "backgroundColor": "#ffffff", "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.8, "seed": 24, "opacity": 90, "layerId": "l-sky", "strokeSharpness": "round" },
+        { "id": "bird-1", "type": "line", "x": 480, "y": 120, "width": 40, "height": 22, "angle": 0, "strokeColor": "#57534e", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.4, "seed": 31, "opacity": 100, "layerId": "l-sky", "strokeSharpness": "round" },
+        { "id": "bird-2", "type": "line", "x": 530, "y": 150, "width": 34, "height": 18, "angle": 0, "strokeColor": "#57534e", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.4, "seed": 32, "opacity": 100, "layerId": "l-sky", "strokeSharpness": "round" }
+      ]
+    },
+    {
+      "id": "l-ground",
+      "name": "地面",
+      "visible": true,
+      "elements": [
+        { "id": "hill-back", "type": "ellipse", "x": -60, "y": 430, "width": 700, "height": 260, "angle": 0, "strokeColor": "#8f8f6f", "backgroundColor": "#d9e7c1", "fillStyle": "hachure", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.8, "seed": 41, "opacity": 80, "layerId": "l-ground", "strokeSharpness": "round" },
+        { "id": "hill-front", "type": "ellipse", "x": 600, "y": 460, "width": 760, "height": 280, "angle": 0, "strokeColor": "#8f8f6f", "backgroundColor": "#cfe3ae", "fillStyle": "hachure", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.8, "seed": 42, "opacity": 85, "layerId": "l-ground", "strokeSharpness": "round" },
+        { "id": "ground-line", "type": "line", "x": 0, "y": 640, "width": 1280, "height": 0, "strokeColor": "#8f8f6f", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.6, "seed": 43, "opacity": 100, "layerId": "l-ground", "strokeSharpness": "round" }
+      ]
+    },
+    {
+      "id": "l-house",
+      "name": "小屋",
+      "visible": true,
+      "elements": [
+        { "id": "house-body", "type": "rectangle", "x": 470, "y": 400, "width": 340, "height": 240, "angle": 0, "strokeColor": "#7c3f2d", "backgroundColor": "#fde8d0", "fillStyle": "hachure", "strokeWidth": 3.5, "strokeStyle": "solid", "roughness": 1.5, "seed": 51, "opacity": 100, "cornerRadius": 6, "layerId": "l-house", "strokeSharpness": "round" },
+        { "id": "roof-left", "type": "line", "x": 440, "y": 400, "width": 205, "height": -120, "strokeColor": "#a13c3c", "strokeWidth": 5, "strokeStyle": "solid", "roughness": 1.5, "seed": 52, "opacity": 100, "layerId": "l-house", "strokeSharpness": "round" },
+        { "id": "roof-right", "type": "line", "x": 645, "y": 280, "width": 195, "height": 120, "strokeColor": "#a13c3c", "strokeWidth": 5, "strokeStyle": "solid", "roughness": 1.5, "seed": 53, "opacity": 100, "layerId": "l-house", "strokeSharpness": "round" },
+        { "id": "roof-fill", "type": "rectangle", "x": 452, "y": 392, "width": 376, "height": 14, "angle": 0, "strokeColor": "#a13c3c", "backgroundColor": "#f2c4a0", "fillStyle": "cross-hatch", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.5, "seed": 54, "opacity": 90, "cornerRadius": 4, "layerId": "l-house", "strokeSharpness": "round" },
+        { "id": "chimney", "type": "rectangle", "x": 730, "y": 310, "width": 34, "height": 70, "angle": 0, "strokeColor": "#7c3f2d", "backgroundColor": "#e8b4a0", "fillStyle": "cross-hatch", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.5, "seed": 55, "opacity": 100, "cornerRadius": 3, "layerId": "l-house", "strokeSharpness": "round" },
+        { "id": "smoke-1", "type": "ellipse", "x": 722, "y": 250, "width": 40, "height": 26, "angle": 0, "strokeColor": "#b0b0b0", "backgroundColor": "#ffffff", "fillStyle": "solid", "strokeWidth": 1.5, "strokeStyle": "solid", "roughness": 2, "seed": 56, "opacity": 55, "layerId": "l-house", "strokeSharpness": "round" },
+        { "id": "smoke-2", "type": "ellipse", "x": 745, "y": 215, "width": 55, "height": 34, "angle": 0, "strokeColor": "#b0b0b0", "backgroundColor": "#ffffff", "fillStyle": "solid", "strokeWidth": 1.5, "strokeStyle": "solid", "roughness": 2, "seed": 57, "opacity": 40, "layerId": "l-house", "strokeSharpness": "round" },
+        { "id": "door", "type": "rectangle", "x": 600, "y": 490, "width": 64, "height": 150, "angle": 0, "strokeColor": "#7c3f2d", "backgroundColor": "#c98f5f", "fillStyle": "hachure", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.4, "seed": 58, "opacity": 100, "cornerRadius": 28, "layerId": "l-house", "strokeSharpness": "round" },
+        { "id": "doorknob", "type": "ellipse", "x": 646, "y": 560, "width": 12, "height": 12, "angle": 0, "strokeColor": "#7c3f2d", "backgroundColor": "#7c3f2d", "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1, "seed": 59, "opacity": 100, "layerId": "l-house", "strokeSharpness": "round" },
+        { "id": "window-l", "type": "rectangle", "x": 510, "y": 440, "width": 62, "height": 62, "angle": 0, "strokeColor": "#4d6a8f", "backgroundColor": "#bfd9f2", "fillStyle": "cross-hatch", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.4, "seed": 60, "opacity": 100, "cornerRadius": 4, "layerId": "l-house", "strokeSharpness": "round" },
+        { "id": "window-l-bar-h", "type": "line", "x": 510, "y": 471, "width": 62, "height": 0, "strokeColor": "#4d6a8f", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.2, "seed": 61, "opacity": 100, "layerId": "l-house", "strokeSharpness": "round" },
+        { "id": "window-l-bar-v", "type": "line", "x": 541, "y": 440, "width": 0, "height": 62, "strokeColor": "#4d6a8f", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.2, "seed": 62, "opacity": 100, "layerId": "l-house", "strokeSharpness": "round" },
+        { "id": "window-r", "type": "rectangle", "x": 708, "y": 440, "width": 62, "height": 62, "angle": 0, "strokeColor": "#4d6a8f", "backgroundColor": "#bfd9f2", "fillStyle": "cross-hatch", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.4, "seed": 63, "opacity": 100, "cornerRadius": 4, "layerId": "l-house", "strokeSharpness": "round" },
+        { "id": "window-r-bar-h", "type": "line", "x": 708, "y": 471, "width": 62, "height": 0, "strokeColor": "#4d6a8f", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.2, "seed": 64, "opacity": 100, "layerId": "l-house", "strokeSharpness": "round" },
+        { "id": "window-r-bar-v", "type": "line", "x": 739, "y": 440, "width": 0, "height": 62, "strokeColor": "#4d6a8f", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.2, "seed": 65, "opacity": 100, "layerId": "l-house", "strokeSharpness": "round" }
+      ]
+    },
+    {
+      "id": "l-nature",
+      "name": "树木篱笆",
+      "visible": true,
+      "elements": [
+        { "id": "tree-1-trunk", "type": "line", "x": 220, "y": 640, "width": 0, "height": -130, "strokeColor": "#7c5e3c", "strokeWidth": 6, "strokeStyle": "solid", "roughness": 1.5, "seed": 71, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "round" },
+        { "id": "tree-1-crown", "type": "ellipse", "x": 130, "y": 380, "width": 180, "height": 150, "angle": 0, "strokeColor": "#5e8c46", "backgroundColor": "#a8d58f", "fillStyle": "hachure", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 2, "seed": 72, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "round" },
+        { "id": "tree-2-trunk", "type": "line", "x": 950, "y": 640, "width": 0, "height": -150, "strokeColor": "#7c5e3c", "strokeWidth": 7, "strokeStyle": "solid", "roughness": 1.5, "seed": 73, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "round" },
+        { "id": "tree-2-crown", "type": "ellipse", "x": 850, "y": 340, "width": 210, "height": 170, "angle": 0, "strokeColor": "#5e8c46", "backgroundColor": "#9ccf80", "fillStyle": "hachure", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 2, "seed": 74, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "round" },
+        { "id": "fence-post-1", "type": "line", "x": 150, "y": 640, "width": 0, "height": -55, "strokeColor": "#9a7b52", "strokeWidth": 4, "strokeStyle": "solid", "roughness": 1.4, "seed": 75, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "sharp" },
+        { "id": "fence-post-2", "type": "line", "x": 230, "y": 640, "width": 0, "height": -55, "strokeColor": "#9a7b52", "strokeWidth": 4, "strokeStyle": "solid", "roughness": 1.4, "seed": 76, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "sharp" },
+        { "id": "fence-post-3", "type": "line", "x": 310, "y": 640, "width": 0, "height": -55, "strokeColor": "#9a7b52", "strokeWidth": 4, "strokeStyle": "solid", "roughness": 1.4, "seed": 77, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "sharp" },
+        { "id": "fence-rail-1", "type": "line", "x": 140, "y": 605, "width": 180, "height": 0, "strokeColor": "#9a7b52", "strokeWidth": 3.5, "strokeStyle": "solid", "roughness": 1.4, "seed": 78, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "round" },
+        { "id": "fence-rail-2", "type": "line", "x": 140, "y": 625, "width": 180, "height": 0, "strokeColor": "#9a7b52", "strokeWidth": 3.5, "strokeStyle": "solid", "roughness": 1.4, "seed": 79, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "round" },
+        { "id": "fence-post-4", "type": "line", "x": 1050, "y": 640, "width": 0, "height": -55, "strokeColor": "#9a7b52", "strokeWidth": 4, "strokeStyle": "solid", "roughness": 1.4, "seed": 80, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "sharp" },
+        { "id": "fence-post-5", "type": "line", "x": 1130, "y": 640, "width": 0, "height": -55, "strokeColor": "#9a7b52", "strokeWidth": 4, "strokeStyle": "solid", "roughness": 1.4, "seed": 81, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "sharp" },
+        { "id": "fence-rail-3", "type": "line", "x": 1040, "y": 605, "width": 180, "height": 0, "strokeColor": "#9a7b52", "strokeWidth": 3.5, "strokeStyle": "solid", "roughness": 1.4, "seed": 82, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "round" },
+        { "id": "fence-rail-4", "type": "line", "x": 1040, "y": 625, "width": 180, "height": 0, "strokeColor": "#9a7b52", "strokeWidth": 3.5, "strokeStyle": "solid", "roughness": 1.4, "seed": 83, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "round" },
+        { "id": "path-1", "type": "line", "x": 620, "y": 645, "width": -30, "height": 110, "strokeColor": "#b09b7a", "strokeWidth": 4, "strokeStyle": "dashed", "roughness": 1.6, "seed": 84, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "round" },
+        { "id": "path-2", "type": "line", "x": 660, "y": 645, "width": 40, "height": 110, "strokeColor": "#b09b7a", "strokeWidth": 4, "strokeStyle": "dashed", "roughness": 1.6, "seed": 85, "opacity": 100, "layerId": "l-nature", "strokeSharpness": "round" }
+      ]
+    },
+    {
+      "id": "l-title",
+      "name": "标题",
+      "visible": true,
+      "elements": [
+        { "id": "title", "type": "text", "x": 420, "y": 40, "width": 440, "height": 60, "angle": 0, "strokeColor": "#3f5c46", "strokeWidth": 2, "roughness": 1.2, "seed": 91, "opacity": 100, "layerId": "l-title", "text": "田园小屋 · 晴日", "fontSize": 44, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "title-underline", "type": "line", "x": 470, "y": 108, "width": 340, "height": 0, "strokeColor": "#3f5c46", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.8, "seed": 92, "opacity": 80, "layerId": "l-title", "strokeSharpness": "round" }
+      ]
+    }
+  ]
+}

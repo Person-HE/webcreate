@@ -1,0 +1,91 @@
+{
+  "canvasWidth": 1280,
+  "canvasHeight": 900,
+  "backgroundColor": "#f0f9ff",
+  "layers": [
+    {
+      "id": "l-title",
+      "name": "标题",
+      "visible": true,
+      "elements": [
+        { "id": "t1", "type": "text", "x": 440, "y": 26, "width": 400, "height": 52, "angle": 0, "strokeColor": "#1e3a5f", "strokeWidth": 2, "roughness": 1.2, "seed": 101, "opacity": 100, "layerId": "l-title", "text": "产品迭代上线流程", "fontSize": 40, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "t2", "type": "line", "x": 480, "y": 94, "width": 320, "height": 0, "strokeColor": "#1e3a5f", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.8, "seed": 102, "opacity": 70, "layerId": "l-title", "strokeSharpness": "round" }
+      ]
+    },
+    {
+      "id": "l-flow-main",
+      "name": "主流程",
+      "visible": true,
+      "elements": [
+        { "id": "start", "type": "ellipse", "x": 60, "y": 182, "width": 130, "height": 66, "angle": 0, "strokeColor": "#166534", "backgroundColor": "#bbf7d0", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 110, "opacity": 100, "layerId": "l-flow-main", "strokeSharpness": "round" },
+        { "id": "start-t", "type": "text", "x": 85, "y": 198, "width": 80, "height": 36, "angle": 0, "strokeColor": "#166534", "strokeWidth": 2, "roughness": 1, "seed": 111, "opacity": 100, "layerId": "l-flow-main", "text": "开始", "fontSize": 24, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "a1", "type": "arrow", "x": 190, "y": 215, "width": 80, "height": 0, "strokeColor": "#334155", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 112, "opacity": 100, "layerId": "l-flow-main", "strokeSharpness": "round" },
+        { "id": "p1", "type": "rectangle", "x": 270, "y": 180, "width": 180, "height": 70, "angle": 0, "strokeColor": "#1d4ed8", "backgroundColor": "#dbeafe", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 113, "opacity": 100, "cornerRadius": 10, "layerId": "l-flow-main", "strokeSharpness": "round" },
+        { "id": "p1-t", "type": "text", "x": 290, "y": 198, "width": 140, "height": 36, "angle": 0, "strokeColor": "#1e3a8a", "strokeWidth": 2, "roughness": 1, "seed": 114, "opacity": 100, "layerId": "l-flow-main", "text": "需求分析", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "a2", "type": "arrow", "x": 450, "y": 215, "width": 80, "height": 0, "strokeColor": "#334155", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 115, "opacity": 100, "layerId": "l-flow-main", "strokeSharpness": "round" },
+        { "id": "p2", "type": "rectangle", "x": 530, "y": 180, "width": 180, "height": 70, "angle": 0, "strokeColor": "#1d4ed8", "backgroundColor": "#dbeafe", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 116, "opacity": 100, "cornerRadius": 10, "layerId": "l-flow-main", "strokeSharpness": "round" },
+        { "id": "p2-t", "type": "text", "x": 550, "y": 198, "width": 140, "height": 36, "angle": 0, "strokeColor": "#1e3a8a", "strokeWidth": 2, "roughness": 1, "seed": 117, "opacity": 100, "layerId": "l-flow-main", "text": "方案设计", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "a3", "type": "arrow", "x": 710, "y": 215, "width": 80, "height": 0, "strokeColor": "#334155", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 118, "opacity": 100, "layerId": "l-flow-main", "strokeSharpness": "round" },
+        { "id": "d1", "type": "diamond", "x": 790, "y": 150, "width": 220, "height": 120, "angle": 0, "strokeColor": "#b45309", "backgroundColor": "#fef3c7", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 119, "opacity": 100, "layerId": "l-flow-main", "strokeSharpness": "round" },
+        { "id": "d1-t", "type": "text", "x": 830, "y": 195, "width": 140, "height": 36, "angle": 0, "strokeColor": "#92400e", "strokeWidth": 2, "roughness": 1, "seed": 120, "opacity": 100, "layerId": "l-flow-main", "text": "评审通过？", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "center" }
+      ]
+    },
+    {
+      "id": "l-flow-row2",
+      "name": "第二行",
+      "visible": true,
+      "elements": [
+        { "id": "yes1-t", "type": "text", "x": 915, "y": 288, "width": 50, "height": 30, "angle": 0, "strokeColor": "#166534", "strokeWidth": 2, "roughness": 1, "seed": 121, "opacity": 100, "layerId": "l-flow-row2", "text": "是", "fontSize": 20, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "a4", "type": "arrow", "x": 900, "y": 270, "width": 0, "height": 70, "strokeColor": "#334155", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 122, "opacity": 100, "layerId": "l-flow-row2", "strokeSharpness": "round" },
+        { "id": "p3", "type": "rectangle", "x": 810, "y": 340, "width": 180, "height": 70, "angle": 0, "strokeColor": "#1d4ed8", "backgroundColor": "#dbeafe", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 123, "opacity": 100, "cornerRadius": 10, "layerId": "l-flow-row2", "strokeSharpness": "round" },
+        { "id": "p3-t", "type": "text", "x": 830, "y": 358, "width": 140, "height": 36, "angle": 0, "strokeColor": "#1e3a8a", "strokeWidth": 2, "roughness": 1, "seed": 124, "opacity": 100, "layerId": "l-flow-row2", "text": "开发实现", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "a5", "type": "arrow", "x": 810, "y": 375, "width": -90, "height": 0, "strokeColor": "#334155", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 125, "opacity": 100, "layerId": "l-flow-row2", "strokeSharpness": "round" },
+        { "id": "p4", "type": "rectangle", "x": 540, "y": 340, "width": 180, "height": 70, "angle": 0, "strokeColor": "#1d4ed8", "backgroundColor": "#dbeafe", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 126, "opacity": 100, "cornerRadius": 10, "layerId": "l-flow-row2", "strokeSharpness": "round" },
+        { "id": "p4-t", "type": "text", "x": 560, "y": 358, "width": 140, "height": 36, "angle": 0, "strokeColor": "#1e3a8a", "strokeWidth": 2, "roughness": 1, "seed": 127, "opacity": 100, "layerId": "l-flow-row2", "text": "单元测试", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "a6", "type": "arrow", "x": 540, "y": 375, "width": -90, "height": 0, "strokeColor": "#334155", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 128, "opacity": 100, "layerId": "l-flow-row2", "strokeSharpness": "round" },
+        { "id": "d2", "type": "diamond", "x": 230, "y": 310, "width": 220, "height": 120, "angle": 0, "strokeColor": "#b45309", "backgroundColor": "#fef3c7", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 129, "opacity": 100, "layerId": "l-flow-row2", "strokeSharpness": "round" },
+        { "id": "d2-t", "type": "text", "x": 270, "y": 355, "width": 140, "height": 36, "angle": 0, "strokeColor": "#92400e", "strokeWidth": 2, "roughness": 1, "seed": 130, "opacity": 100, "layerId": "l-flow-row2", "text": "测试通过？", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "center" }
+      ]
+    },
+    {
+      "id": "l-flow-row3",
+      "name": "第三行",
+      "visible": true,
+      "elements": [
+        { "id": "yes2-t", "type": "text", "x": 355, "y": 452, "width": 50, "height": 30, "angle": 0, "strokeColor": "#166534", "strokeWidth": 2, "roughness": 1, "seed": 131, "opacity": 100, "layerId": "l-flow-row3", "text": "是", "fontSize": 20, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "a7", "type": "arrow", "x": 340, "y": 430, "width": 0, "height": 90, "strokeColor": "#334155", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 132, "opacity": 100, "layerId": "l-flow-row3", "strokeSharpness": "round" },
+        { "id": "p5", "type": "rectangle", "x": 250, "y": 520, "width": 180, "height": 70, "angle": 0, "strokeColor": "#7c3aed", "backgroundColor": "#ede9fe", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 133, "opacity": 100, "cornerRadius": 10, "layerId": "l-flow-row3", "strokeSharpness": "round" },
+        { "id": "p5-t", "type": "text", "x": 270, "y": 538, "width": 140, "height": 36, "angle": 0, "strokeColor": "#5b21b6", "strokeWidth": 2, "roughness": 1, "seed": 134, "opacity": 100, "layerId": "l-flow-row3", "text": "灰度发布", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "a8", "type": "arrow", "x": 430, "y": 555, "width": 80, "height": 0, "strokeColor": "#334155", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 135, "opacity": 100, "layerId": "l-flow-row3", "strokeSharpness": "round" },
+        { "id": "p6", "type": "rectangle", "x": 510, "y": 520, "width": 180, "height": 70, "angle": 0, "strokeColor": "#7c3aed", "backgroundColor": "#ede9fe", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 136, "opacity": 100, "cornerRadius": 10, "layerId": "l-flow-row3", "strokeSharpness": "round" },
+        { "id": "p6-t", "type": "text", "x": 530, "y": 538, "width": 140, "height": 36, "angle": 0, "strokeColor": "#5b21b6", "strokeWidth": 2, "roughness": 1, "seed": 137, "opacity": 100, "layerId": "l-flow-row3", "text": "全量上线", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "a9", "type": "arrow", "x": 690, "y": 555, "width": 80, "height": 0, "strokeColor": "#334155", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 138, "opacity": 100, "layerId": "l-flow-row3", "strokeSharpness": "round" },
+        { "id": "end", "type": "ellipse", "x": 770, "y": 520, "width": 150, "height": 70, "angle": 0, "strokeColor": "#166534", "backgroundColor": "#bbf7d0", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 139, "opacity": 100, "layerId": "l-flow-row3", "strokeSharpness": "round" },
+        { "id": "end-t", "type": "text", "x": 785, "y": 538, "width": 120, "height": 36, "angle": 0, "strokeColor": "#166534", "strokeWidth": 2, "roughness": 1, "seed": 140, "opacity": 100, "layerId": "l-flow-row3", "text": "上线成功", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "center" }
+      ]
+    },
+    {
+      "id": "l-flow-loops",
+      "name": "回退支路",
+      "visible": true,
+      "elements": [
+        { "id": "loop1-s1", "type": "line", "x": 900, "y": 100, "width": 0, "height": 50, "strokeColor": "#b91c1c", "strokeWidth": 2, "strokeStyle": "dashed", "roughness": 1.2, "seed": 141, "opacity": 100, "layerId": "l-flow-loops", "strokeSharpness": "round" },
+        { "id": "loop1-s2", "type": "line", "x": 360, "y": 100, "width": 540, "height": 0, "strokeColor": "#b91c1c", "strokeWidth": 2, "strokeStyle": "dashed", "roughness": 1.2, "seed": 142, "opacity": 100, "layerId": "l-flow-loops", "strokeSharpness": "round" },
+        { "id": "loop1-s3", "type": "arrow", "x": 360, "y": 100, "width": 0, "height": 80, "strokeColor": "#b91c1c", "strokeWidth": 2, "strokeStyle": "dashed", "roughness": 1.2, "seed": 143, "opacity": 100, "layerId": "l-flow-loops", "strokeSharpness": "round" },
+        { "id": "loop1-t", "type": "text", "x": 380, "y": 72, "width": 180, "height": 28, "angle": 0, "strokeColor": "#b91c1c", "strokeWidth": 2, "roughness": 1, "seed": 144, "opacity": 100, "layerId": "l-flow-loops", "text": "否：修改后重审", "fontSize": 18, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "loop2-s1", "type": "line", "x": 340, "y": 310, "width": 0, "height": -45, "strokeColor": "#b91c1c", "strokeWidth": 2, "strokeStyle": "dashed", "roughness": 1.2, "seed": 145, "opacity": 100, "layerId": "l-flow-loops", "strokeSharpness": "round" },
+        { "id": "loop2-s2", "type": "line", "x": 340, "y": 265, "width": 520, "height": 0, "strokeColor": "#b91c1c", "strokeWidth": 2, "strokeStyle": "dashed", "roughness": 1.2, "seed": 146, "opacity": 100, "layerId": "l-flow-loops", "strokeSharpness": "round" },
+        { "id": "loop2-s3", "type": "arrow", "x": 860, "y": 265, "width": 0, "height": 75, "strokeColor": "#b91c1c", "strokeWidth": 2, "strokeStyle": "dashed", "roughness": 1.2, "seed": 147, "opacity": 100, "layerId": "l-flow-loops", "strokeSharpness": "round" },
+        { "id": "loop2-t", "type": "text", "x": 360, "y": 236, "width": 160, "height": 28, "angle": 0, "strokeColor": "#b91c1c", "strokeWidth": 2, "roughness": 1, "seed": 148, "opacity": 100, "layerId": "l-flow-loops", "text": "否：修复缺陷", "fontSize": 18, "fontFamily": "Virgil", "textAlign": "center" }
+      ]
+    },
+    {
+      "id": "l-footer",
+      "name": "脚注",
+      "visible": true,
+      "elements": [
+        { "id": "footer", "type": "text", "x": 500, "y": 830, "width": 280, "height": 30, "angle": 0, "strokeColor": "#94a3b8", "strokeWidth": 2, "roughness": 1, "seed": 149, "opacity": 90, "layerId": "l-footer", "text": "WebCreate · 手绘风流程图", "fontSize": 18, "fontFamily": "Virgil", "textAlign": "center" }
+      ]
+    }
+  ]
+}

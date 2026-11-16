@@ -1,0 +1,72 @@
+{
+  "canvasWidth": 1280,
+  "canvasHeight": 800,
+  "backgroundColor": "#fffdf5",
+  "layers": [
+    {
+      "id": "l-frame",
+      "name": "坐标框架",
+      "visible": true,
+      "elements": [
+        { "id": "title", "type": "text", "x": 340, "y": 30, "width": 600, "height": 52, "angle": 0, "strokeColor": "#1e3a5f", "strokeWidth": 2, "roughness": 1.2, "seed": 201, "opacity": 100, "layerId": "l-frame", "text": "2026 年季度营收与增长趋势", "fontSize": 40, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "title-u", "type": "line", "x": 440, "y": 96, "width": 400, "height": 0, "strokeColor": "#1e3a5f", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.8, "seed": 202, "opacity": 70, "layerId": "l-frame", "strokeSharpness": "round" },
+        { "id": "y-axis", "type": "line", "x": 140, "y": 120, "width": 0, "height": 500, "strokeColor": "#334155", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 203, "opacity": 100, "layerId": "l-frame", "strokeSharpness": "round" },
+        { "id": "x-axis", "type": "line", "x": 140, "y": 620, "width": 940, "height": 0, "strokeColor": "#334155", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 204, "opacity": 100, "layerId": "l-frame", "strokeSharpness": "round" },
+        { "id": "grid-1", "type": "line", "x": 140, "y": 495, "width": 940, "height": 0, "strokeColor": "#cbd5e1", "strokeWidth": 1.5, "strokeStyle": "dashed", "roughness": 1, "seed": 205, "opacity": 90, "layerId": "l-frame", "strokeSharpness": "round" },
+        { "id": "grid-2", "type": "line", "x": 140, "y": 370, "width": 940, "height": 0, "strokeColor": "#cbd5e1", "strokeWidth": 1.5, "strokeStyle": "dashed", "roughness": 1, "seed": 206, "opacity": 90, "layerId": "l-frame", "strokeSharpness": "round" },
+        { "id": "grid-3", "type": "line", "x": 140, "y": 245, "width": 940, "height": 0, "strokeColor": "#cbd5e1", "strokeWidth": 1.5, "strokeStyle": "dashed", "roughness": 1, "seed": 207, "opacity": 90, "layerId": "l-frame", "strokeSharpness": "round" },
+        { "id": "grid-4", "type": "line", "x": 140, "y": 120, "width": 940, "height": 0, "strokeColor": "#cbd5e1", "strokeWidth": 1.5, "strokeStyle": "dashed", "roughness": 1, "seed": 208, "opacity": 90, "layerId": "l-frame", "strokeSharpness": "round" },
+        { "id": "ylab-0", "type": "text", "x": 70, "y": 608, "width": 56, "height": 24, "angle": 0, "strokeColor": "#64748b", "strokeWidth": 2, "roughness": 1, "seed": 209, "opacity": 100, "layerId": "l-frame", "text": "0", "fontSize": 16, "fontFamily": "Virgil", "textAlign": "right" },
+        { "id": "ylab-50", "type": "text", "x": 46, "y": 483, "width": 80, "height": 24, "angle": 0, "strokeColor": "#64748b", "strokeWidth": 2, "roughness": 1, "seed": 210, "opacity": 100, "layerId": "l-frame", "text": "50万", "fontSize": 16, "fontFamily": "Virgil", "textAlign": "right" },
+        { "id": "ylab-100", "type": "text", "x": 34, "y": 358, "width": 92, "height": 24, "angle": 0, "strokeColor": "#64748b", "strokeWidth": 2, "roughness": 1, "seed": 211, "opacity": 100, "layerId": "l-frame", "text": "100万", "fontSize": 16, "fontFamily": "Virgil", "textAlign": "right" },
+        { "id": "ylab-150", "type": "text", "x": 34, "y": 233, "width": 92, "height": 24, "angle": 0, "strokeColor": "#64748b", "strokeWidth": 2, "roughness": 1, "seed": 212, "opacity": 100, "layerId": "l-frame", "text": "150万", "fontSize": 16, "fontFamily": "Virgil", "textAlign": "right" },
+        { "id": "ylab-200", "type": "text", "x": 34, "y": 108, "width": 92, "height": 24, "angle": 0, "strokeColor": "#64748b", "strokeWidth": 2, "roughness": 1, "seed": 213, "opacity": 100, "layerId": "l-frame", "text": "200万", "fontSize": 16, "fontFamily": "Virgil", "textAlign": "right" }
+      ]
+    },
+    {
+      "id": "l-bars",
+      "name": "柱体",
+      "visible": true,
+      "elements": [
+        { "id": "bar-q1", "type": "rectangle", "x": 260, "y": 420, "width": 120, "height": 200, "angle": 0, "strokeColor": "#2563eb", "backgroundColor": "#93c5fd", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.4, "seed": 221, "opacity": 100, "cornerRadius": 6, "layerId": "l-bars", "strokeSharpness": "round" },
+        { "id": "bar-q2", "type": "rectangle", "x": 480, "y": 345, "width": 120, "height": 275, "angle": 0, "strokeColor": "#2563eb", "backgroundColor": "#93c5fd", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.4, "seed": 222, "opacity": 100, "cornerRadius": 6, "layerId": "l-bars", "strokeSharpness": "round" },
+        { "id": "bar-q3", "type": "rectangle", "x": 700, "y": 270, "width": 120, "height": 350, "angle": 0, "strokeColor": "#2563eb", "backgroundColor": "#93c5fd", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.4, "seed": 223, "opacity": 100, "cornerRadius": 6, "layerId": "l-bars", "strokeSharpness": "round" },
+        { "id": "bar-q4", "type": "rectangle", "x": 920, "y": 145, "width": 120, "height": 475, "angle": 0, "strokeColor": "#2563eb", "backgroundColor": "#93c5fd", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.4, "seed": 224, "opacity": 100, "cornerRadius": 6, "layerId": "l-bars", "strokeSharpness": "round" },
+        { "id": "v-q1", "type": "text", "x": 285, "y": 386, "width": 70, "height": 30, "angle": 0, "strokeColor": "#1d4ed8", "strokeWidth": 2, "roughness": 1, "seed": 225, "opacity": 100, "layerId": "l-bars", "text": "80万", "fontSize": 20, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "v-q2", "type": "text", "x": 505, "y": 311, "width": 70, "height": 30, "angle": 0, "strokeColor": "#1d4ed8", "strokeWidth": 2, "roughness": 1, "seed": 226, "opacity": 100, "layerId": "l-bars", "text": "110万", "fontSize": 20, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "v-q3", "type": "text", "x": 725, "y": 236, "width": 70, "height": 30, "angle": 0, "strokeColor": "#1d4ed8", "strokeWidth": 2, "roughness": 1, "seed": 227, "opacity": 100, "layerId": "l-bars", "text": "140万", "fontSize": 20, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "v-q4", "type": "text", "x": 945, "y": 111, "width": 70, "height": 30, "angle": 0, "strokeColor": "#1d4ed8", "strokeWidth": 2, "roughness": 1, "seed": 228, "opacity": 100, "layerId": "l-bars", "text": "190万", "fontSize": 20, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "x-q1", "type": "text", "x": 290, "y": 640, "width": 60, "height": 32, "angle": 0, "strokeColor": "#334155", "strokeWidth": 2, "roughness": 1, "seed": 229, "opacity": 100, "layerId": "l-bars", "text": "Q1", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "x-q2", "type": "text", "x": 510, "y": 640, "width": 60, "height": 32, "angle": 0, "strokeColor": "#334155", "strokeWidth": 2, "roughness": 1, "seed": 230, "opacity": 100, "layerId": "l-bars", "text": "Q2", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "x-q3", "type": "text", "x": 730, "y": 640, "width": 60, "height": 32, "angle": 0, "strokeColor": "#334155", "strokeWidth": 2, "roughness": 1, "seed": 231, "opacity": 100, "layerId": "l-bars", "text": "Q3", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "x-q4", "type": "text", "x": 950, "y": 640, "width": 60, "height": 32, "angle": 0, "strokeColor": "#334155", "strokeWidth": 2, "roughness": 1, "seed": 232, "opacity": 100, "layerId": "l-bars", "text": "Q4", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "center" }
+      ]
+    },
+    {
+      "id": "l-trend",
+      "name": "趋势线",
+      "visible": true,
+      "elements": [
+        { "id": "trend-1", "type": "line", "x": 320, "y": 420, "width": 220, "height": -75, "strokeColor": "#dc2626", "strokeWidth": 3.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 241, "opacity": 100, "layerId": "l-trend", "strokeSharpness": "round" },
+        { "id": "trend-2", "type": "line", "x": 540, "y": 345, "width": 220, "height": -75, "strokeColor": "#dc2626", "strokeWidth": 3.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 242, "opacity": 100, "layerId": "l-trend", "strokeSharpness": "round" },
+        { "id": "trend-3", "type": "line", "x": 760, "y": 270, "width": 220, "height": -125, "strokeColor": "#dc2626", "strokeWidth": 3.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 243, "opacity": 100, "layerId": "l-trend", "strokeSharpness": "round" },
+        { "id": "dot-1", "type": "ellipse", "x": 313, "y": 413, "width": 14, "height": 14, "angle": 0, "strokeColor": "#dc2626", "backgroundColor": "#fecaca", "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1, "seed": 244, "opacity": 100, "layerId": "l-trend", "strokeSharpness": "round" },
+        { "id": "dot-2", "type": "ellipse", "x": 533, "y": 338, "width": 14, "height": 14, "angle": 0, "strokeColor": "#dc2626", "backgroundColor": "#fecaca", "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1, "seed": 245, "opacity": 100, "layerId": "l-trend", "strokeSharpness": "round" },
+        { "id": "dot-3", "type": "ellipse", "x": 753, "y": 263, "width": 14, "height": 14, "angle": 0, "strokeColor": "#dc2626", "backgroundColor": "#fecaca", "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1, "seed": 246, "opacity": 100, "layerId": "l-trend", "strokeSharpness": "round" },
+        { "id": "dot-4", "type": "ellipse", "x": 973, "y": 138, "width": 14, "height": 14, "angle": 0, "strokeColor": "#dc2626", "backgroundColor": "#fecaca", "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1, "seed": 247, "opacity": 100, "layerId": "l-trend", "strokeSharpness": "round" }
+      ]
+    },
+    {
+      "id": "l-legend",
+      "name": "图例",
+      "visible": true,
+      "elements": [
+        { "id": "lg-bar", "type": "rectangle", "x": 1090, "y": 150, "width": 40, "height": 22, "angle": 0, "strokeColor": "#2563eb", "backgroundColor": "#93c5fd", "fillStyle": "hachure", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.2, "seed": 251, "opacity": 100, "cornerRadius": 3, "layerId": "l-legend", "strokeSharpness": "round" },
+        { "id": "lg-bar-t", "type": "text", "x": 1140, "y": 148, "width": 110, "height": 28, "angle": 0, "strokeColor": "#334155", "strokeWidth": 2, "roughness": 1, "seed": 252, "opacity": 100, "layerId": "l-legend", "text": "季度营收", "fontSize": 18, "fontFamily": "Virgil", "textAlign": "left" },
+        { "id": "lg-line", "type": "line", "x": 1090, "y": 200, "width": 40, "height": 0, "strokeColor": "#dc2626", "strokeWidth": 3.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 253, "opacity": 100, "layerId": "l-legend", "strokeSharpness": "round" },
+        { "id": "lg-line-t", "type": "text", "x": 1140, "y": 186, "width": 110, "height": 28, "angle": 0, "strokeColor": "#334155", "strokeWidth": 2, "roughness": 1, "seed": 254, "opacity": 100, "layerId": "l-legend", "text": "增长趋势", "fontSize": 18, "fontFamily": "Virgil", "textAlign": "left" },
+        { "id": "footer", "type": "text", "x": 440, "y": 730, "width": 400, "height": 30, "angle": 0, "strokeColor": "#92400e", "strokeWidth": 2, "roughness": 1, "seed": 255, "opacity": 90, "layerId": "l-legend", "text": "单位：万元 · WebCreate 手绘图表", "fontSize": 18, "fontFamily": "Virgil", "textAlign": "center" }
+      ]
+    }
+  ]
+}

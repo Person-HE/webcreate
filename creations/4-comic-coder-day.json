@@ -1,0 +1,112 @@
+{
+  "canvasWidth": 1280,
+  "canvasHeight": 900,
+  "backgroundColor": "#f8f5ee",
+  "layers": [
+    {
+      "id": "l-title",
+      "name": "标题",
+      "visible": true,
+      "elements": [
+        { "id": "c-title", "type": "text", "x": 490, "y": 22, "width": 300, "height": 48, "angle": 0, "strokeColor": "#111827", "strokeWidth": 2, "roughness": 1.2, "seed": 301, "opacity": 100, "layerId": "l-title", "text": "程序员的日常", "fontSize": 38, "fontFamily": "Virgil", "textAlign": "center" }
+      ]
+    },
+    {
+      "id": "l-panel1",
+      "name": "第一格·灵感",
+      "visible": true,
+      "elements": [
+        { "id": "p1-frame", "type": "rectangle", "x": 80, "y": 110, "width": 520, "height": 340, "angle": 0, "strokeColor": "#111827", "backgroundColor": "transparent", "fillStyle": "none", "strokeWidth": 4, "strokeStyle": "solid", "roughness": 1.4, "seed": 310, "opacity": 100, "cornerRadius": 4, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-cap", "type": "text", "x": 96, "y": 122, "width": 220, "height": 30, "angle": 0, "strokeColor": "#1f2937", "strokeWidth": 2, "roughness": 1, "seed": 311, "opacity": 100, "layerId": "l-panel1", "text": "10:00 · 灵感爆发", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "left" },
+        { "id": "p1-bulb", "type": "ellipse", "x": 420, "y": 165, "width": 52, "height": 58, "angle": 0, "strokeColor": "#a16207", "backgroundColor": "#fde047", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.3, "seed": 312, "opacity": 100, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-bulb-base", "type": "line", "x": 436, "y": 228, "width": 20, "height": 0, "strokeColor": "#a16207", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1, "seed": 313, "opacity": 100, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-ray-1", "type": "line", "x": 398, "y": 155, "width": -16, "height": -14, "strokeColor": "#f59e0b", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.2, "seed": 314, "opacity": 100, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-ray-2", "type": "line", "x": 494, "y": 155, "width": 16, "height": -14, "strokeColor": "#f59e0b", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.2, "seed": 315, "opacity": 100, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-head", "type": "ellipse", "x": 198, "y": 218, "width": 48, "height": 48, "angle": 0, "strokeColor": "#111827", "backgroundColor": "#fef3c7", "fillStyle": "hachure", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.3, "seed": 316, "opacity": 100, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-smile", "type": "line", "x": 212, "y": 250, "width": 20, "height": 8, "strokeColor": "#111827", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 317, "opacity": 100, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-body", "type": "line", "x": 222, "y": 266, "width": 0, "height": 64, "strokeColor": "#111827", "strokeWidth": 3.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 318, "opacity": 100, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-arm-l", "type": "line", "x": 222, "y": 282, "width": -34, "height": -32, "strokeColor": "#111827", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 319, "opacity": 100, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-arm-r", "type": "line", "x": 222, "y": 282, "width": 34, "height": -32, "strokeColor": "#111827", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 320, "opacity": 100, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-leg-l", "type": "line", "x": 222, "y": 330, "width": -18, "height": 36, "strokeColor": "#111827", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 321, "opacity": 100, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-leg-r", "type": "line", "x": 222, "y": 330, "width": 18, "height": 36, "strokeColor": "#111827", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 322, "opacity": 100, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-desk", "type": "rectangle", "x": 130, "y": 372, "width": 200, "height": 16, "angle": 0, "strokeColor": "#7c5e3c", "backgroundColor": "#e7c9a0", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.3, "seed": 323, "opacity": 100, "cornerRadius": 3, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-laptop", "type": "rectangle", "x": 268, "y": 340, "width": 60, "height": 32, "angle": 0, "strokeColor": "#475569", "backgroundColor": "#bfdbfe", "fillStyle": "hachure", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.2, "seed": 324, "opacity": 100, "cornerRadius": 3, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-bubble", "type": "ellipse", "x": 320, "y": 250, "width": 180, "height": 76, "angle": 0, "strokeColor": "#111827", "backgroundColor": "#ffffff", "fillStyle": "solid", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.3, "seed": 325, "opacity": 100, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-bubble-tail", "type": "line", "x": 350, "y": 326, "width": -28, "height": 28, "strokeColor": "#111827", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 326, "opacity": 100, "layerId": "l-panel1", "strokeSharpness": "round" },
+        { "id": "p1-bubble-t", "type": "text", "x": 340, "y": 274, "width": 140, "height": 30, "angle": 0, "strokeColor": "#111827", "strokeWidth": 2, "roughness": 1, "seed": 327, "opacity": 100, "layerId": "l-panel1", "text": "这个方案完美！", "fontSize": 19, "fontFamily": "Virgil", "textAlign": "center" }
+      ]
+    },
+    {
+      "id": "l-panel2",
+      "name": "第二格·改需求",
+      "visible": true,
+      "elements": [
+        { "id": "p2-frame", "type": "rectangle", "x": 680, "y": 110, "width": 520, "height": 340, "angle": 0, "strokeColor": "#111827", "backgroundColor": "transparent", "fillStyle": "none", "strokeWidth": 4, "strokeStyle": "solid", "roughness": 1.4, "seed": 330, "opacity": 100, "cornerRadius": 4, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-cap", "type": "text", "x": 696, "y": 122, "width": 220, "height": 30, "angle": 0, "strokeColor": "#1f2937", "strokeWidth": 2, "roughness": 1, "seed": 331, "opacity": 100, "layerId": "l-panel2", "text": "14:00 · 需求变更", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "left" },
+        { "id": "p2-head", "type": "ellipse", "x": 738, "y": 250, "width": 48, "height": 48, "angle": 0, "strokeColor": "#111827", "backgroundColor": "#fef3c7", "fillStyle": "hachure", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.3, "seed": 332, "opacity": 100, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-mouth", "type": "ellipse", "x": 752, "y": 280, "width": 20, "height": 12, "angle": 0, "strokeColor": "#111827", "backgroundColor": "#111827", "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1, "seed": 333, "opacity": 100, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-body", "type": "line", "x": 762, "y": 298, "width": 0, "height": 60, "strokeColor": "#111827", "strokeWidth": 3.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 334, "opacity": 100, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-arm-l", "type": "line", "x": 762, "y": 312, "width": -30, "height": 20, "strokeColor": "#111827", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 335, "opacity": 100, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-leg-l", "type": "line", "x": 762, "y": 358, "width": -16, "height": 36, "strokeColor": "#111827", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 336, "opacity": 100, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-leg-r", "type": "line", "x": 762, "y": 358, "width": 16, "height": 36, "strokeColor": "#111827", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 337, "opacity": 100, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-boss-head", "type": "ellipse", "x": 1002, "y": 262, "width": 50, "height": 50, "angle": 0, "strokeColor": "#111827", "backgroundColor": "#e5e7eb", "fillStyle": "hachure", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.3, "seed": 338, "opacity": 100, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-boss-hat", "type": "rectangle", "x": 994, "y": 240, "width": 66, "height": 16, "angle": 0, "strokeColor": "#111827", "backgroundColor": "#334155", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 339, "opacity": 100, "cornerRadius": 4, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-boss-glasses", "type": "line", "x": 1012, "y": 280, "width": 30, "height": 0, "strokeColor": "#111827", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1, "seed": 340, "opacity": 100, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-boss-body", "type": "rectangle", "x": 996, "y": 312, "width": 62, "height": 76, "angle": 0, "strokeColor": "#111827", "backgroundColor": "#cbd5e1", "fillStyle": "hachure", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 341, "opacity": 100, "cornerRadius": 8, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-brief", "type": "rectangle", "x": 1062, "y": 360, "width": 34, "height": 26, "angle": 0, "strokeColor": "#7c3f2d", "backgroundColor": "#c98f5f", "fillStyle": "hachure", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.2, "seed": 342, "opacity": 100, "cornerRadius": 4, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-shock-1", "type": "line", "x": 726, "y": 240, "width": -14, "height": -12, "strokeColor": "#dc2626", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 343, "opacity": 100, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-shock-2", "type": "line", "x": 788, "y": 238, "width": 14, "height": -12, "strokeColor": "#dc2626", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 344, "opacity": 100, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-bubble", "type": "ellipse", "x": 810, "y": 152, "width": 250, "height": 74, "angle": 0, "strokeColor": "#111827", "backgroundColor": "#ffffff", "fillStyle": "solid", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.3, "seed": 345, "opacity": 100, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-bubble-tail", "type": "line", "x": 1006, "y": 226, "width": 12, "height": 34, "strokeColor": "#111827", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 346, "opacity": 100, "layerId": "l-panel2", "strokeSharpness": "round" },
+        { "id": "p2-bubble-t", "type": "text", "x": 836, "y": 168, "width": 200, "height": 52, "angle": 0, "strokeColor": "#111827", "strokeWidth": 2, "roughness": 1, "seed": 347, "opacity": 100, "layerId": "l-panel2", "text": "需求整体改一下，\n明天就要！", "fontSize": 18, "fontFamily": "Virgil", "textAlign": "center" }
+      ]
+    },
+    {
+      "id": "l-panel3",
+      "name": "第三格·加班",
+      "visible": true,
+      "elements": [
+        { "id": "p3-frame", "type": "rectangle", "x": 80, "y": 510, "width": 520, "height": 340, "angle": 0, "strokeColor": "#111827", "backgroundColor": "transparent", "fillStyle": "none", "strokeWidth": 4, "strokeStyle": "solid", "roughness": 1.4, "seed": 350, "opacity": 100, "cornerRadius": 4, "layerId": "l-panel3", "strokeSharpness": "round" },
+        { "id": "p3-cap", "type": "text", "x": 96, "y": 522, "width": 220, "height": 30, "angle": 0, "strokeColor": "#1f2937", "strokeWidth": 2, "roughness": 1, "seed": 351, "opacity": 100, "layerId": "l-panel3", "text": "20:00 · 深夜加班", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "left" },
+        { "id": "p3-moon", "type": "ellipse", "x": 480, "y": 556, "width": 56, "height": 56, "angle": 0, "strokeColor": "#a16207", "backgroundColor": "#fde68a", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.3, "seed": 352, "opacity": 100, "layerId": "l-panel3", "strokeSharpness": "round" },
+        { "id": "p3-star-1", "type": "line", "x": 440, "y": 580, "width": 12, "height": 0, "strokeColor": "#f59e0b", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.2, "seed": 353, "opacity": 100, "layerId": "l-panel3", "strokeSharpness": "round" },
+        { "id": "p3-star-2", "type": "line", "x": 556, "y": 600, "width": 12, "height": 0, "strokeColor": "#f59e0b", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.2, "seed": 354, "opacity": 100, "layerId": "l-panel3", "strokeSharpness": "round" },
+        { "id": "p3-desk", "type": "rectangle", "x": 120, "y": 762, "width": 280, "height": 18, "angle": 0, "strokeColor": "#7c5e3c", "backgroundColor": "#e7c9a0", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.3, "seed": 355, "opacity": 100, "cornerRadius": 3, "layerId": "l-panel3", "strokeSharpness": "round" },
+        { "id": "p3-monitor", "type": "rectangle", "x": 330, "y": 686, "width": 80, "height": 60, "angle": 0, "strokeColor": "#475569", "backgroundColor": "#bfdbfe", "fillStyle": "hachure", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 356, "opacity": 100, "cornerRadius": 4, "layerId": "l-panel3", "strokeSharpness": "round" },
+        { "id": "p3-monitor-stand", "type": "line", "x": 370, "y": 746, "width": 0, "height": 16, "strokeColor": "#475569", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 357, "opacity": 100, "layerId": "l-panel3", "strokeSharpness": "round" },
+        { "id": "p3-head", "type": "ellipse", "x": 210, "y": 706, "width": 56, "height": 42, "angle": 0.25, "strokeColor": "#111827", "backgroundColor": "#fef3c7", "fillStyle": "hachure", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.3, "seed": 358, "opacity": 100, "layerId": "l-panel3", "strokeSharpness": "round" },
+        { "id": "p3-body", "type": "line", "x": 258, "y": 730, "width": 34, "height": 32, "strokeColor": "#111827", "strokeWidth": 3.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 359, "opacity": 100, "layerId": "l-panel3", "strokeSharpness": "round" },
+        { "id": "p3-zzz", "type": "text", "x": 280, "y": 640, "width": 110, "height": 34, "angle": 0, "strokeColor": "#64748b", "strokeWidth": 2, "roughness": 1, "seed": 360, "opacity": 100, "layerId": "l-panel3", "text": "Z z z ...", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "left" },
+        { "id": "p3-coffee", "type": "rectangle", "x": 160, "y": 726, "width": 34, "height": 36, "angle": 0, "strokeColor": "#7c3f2d", "backgroundColor": "#e8b4a0", "fillStyle": "hachure", "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1.2, "seed": 361, "opacity": 100, "cornerRadius": 3, "layerId": "l-panel3", "strokeSharpness": "round" },
+        { "id": "p3-steam", "type": "line", "x": 177, "y": 720, "width": 0, "height": -22, "strokeColor": "#94a3b8", "strokeWidth": 2, "strokeStyle": "dashed", "roughness": 1.4, "seed": 362, "opacity": 80, "layerId": "l-panel3", "strokeSharpness": "round" },
+        { "id": "p3-clock", "type": "ellipse", "x": 170, "y": 560, "width": 50, "height": 50, "angle": 0, "strokeColor": "#334155", "backgroundColor": "#f1f5f9", "fillStyle": "solid", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 363, "opacity": 100, "layerId": "l-panel3", "strokeSharpness": "round" },
+        { "id": "p3-clock-h", "type": "line", "x": 195, "y": 585, "width": 0, "height": -16, "strokeColor": "#334155", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1, "seed": 364, "opacity": 100, "layerId": "l-panel3", "strokeSharpness": "round" },
+        { "id": "p3-clock-m", "type": "line", "x": 195, "y": 585, "width": 12, "height": -10, "strokeColor": "#334155", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1, "seed": 365, "opacity": 100, "layerId": "l-panel3", "strokeSharpness": "round" }
+      ]
+    },
+    {
+      "id": "l-panel4",
+      "name": "第四格·上线",
+      "visible": true,
+      "elements": [
+        { "id": "p4-frame", "type": "rectangle", "x": 680, "y": 510, "width": 520, "height": 340, "angle": 0, "strokeColor": "#111827", "backgroundColor": "transparent", "fillStyle": "none", "strokeWidth": 4, "strokeStyle": "solid", "roughness": 1.4, "seed": 370, "opacity": 100, "cornerRadius": 4, "layerId": "l-panel4", "strokeSharpness": "round" },
+        { "id": "p4-cap", "type": "text", "x": 696, "y": 522, "width": 220, "height": 30, "angle": 0, "strokeColor": "#1f2937", "strokeWidth": 2, "roughness": 1, "seed": 371, "opacity": 100, "layerId": "l-panel4", "text": "23:00 · 成功上线", "fontSize": 22, "fontFamily": "Virgil", "textAlign": "left" },
+        { "id": "p4-head", "type": "ellipse", "x": 876, "y": 660, "width": 50, "height": 50, "angle": 0, "strokeColor": "#111827", "backgroundColor": "#fef3c7", "fillStyle": "hachure", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.3, "seed": 372, "opacity": 100, "layerId": "l-panel4", "strokeSharpness": "round" },
+        { "id": "p4-smile", "type": "line", "x": 892, "y": 694, "width": 20, "height": 8, "strokeColor": "#111827", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 373, "opacity": 100, "layerId": "l-panel4", "strokeSharpness": "round" },
+        { "id": "p4-body", "type": "line", "x": 901, "y": 710, "width": 0, "height": 64, "strokeColor": "#111827", "strokeWidth": 3.5, "strokeStyle": "solid", "roughness": 1.2, "seed": 374, "opacity": 100, "layerId": "l-panel4", "strokeSharpness": "round" },
+        { "id": "p4-arm-l", "type": "line", "x": 901, "y": 726, "width": -38, "height": -36, "strokeColor": "#111827", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 375, "opacity": 100, "layerId": "l-panel4", "strokeSharpness": "round" },
+        { "id": "p4-arm-r", "type": "line", "x": 901, "y": 726, "width": 38, "height": -36, "strokeColor": "#111827", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 376, "opacity": 100, "layerId": "l-panel4", "strokeSharpness": "round" },
+        { "id": "p4-leg-l", "type": "line", "x": 901, "y": 774, "width": -18, "height": 38, "strokeColor": "#111827", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 377, "opacity": 100, "layerId": "l-panel4", "strokeSharpness": "round" },
+        { "id": "p4-leg-r", "type": "line", "x": 901, "y": 774, "width": 18, "height": 38, "strokeColor": "#111827", "strokeWidth": 3, "strokeStyle": "solid", "roughness": 1.2, "seed": 378, "opacity": 100, "layerId": "l-panel4", "strokeSharpness": "round" },
+        { "id": "p4-bubble", "type": "ellipse", "x": 760, "y": 560, "width": 260, "height": 72, "angle": 0, "strokeColor": "#111827", "backgroundColor": "#ffffff", "fillStyle": "solid", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.3, "seed": 379, "opacity": 100, "layerId": "l-panel4", "strokeSharpness": "round" },
+        { "id": "p4-bubble-t", "type": "text", "x": 800, "y": 584, "width": 180, "height": 30, "angle": 0, "strokeColor": "#111827", "strokeWidth": 2, "roughness": 1, "seed": 380, "opacity": 100, "layerId": "l-panel4", "text": "v2.0 发布成功！", "fontSize": 20, "fontFamily": "Virgil", "textAlign": "center" },
+        { "id": "p4-cf-1", "type": "rectangle", "x": 1080, "y": 590, "width": 16, "height": 16, "angle": 0.4, "strokeColor": "#dc2626", "backgroundColor": "#fecaca", "fillStyle": "solid", "strokeWidth": 1.5, "strokeStyle": "solid", "roughness": 1, "seed": 381, "opacity": 100, "cornerRadius": 2, "layerId": "l-panel4", "strokeSharpness": "round" },
+        { "id": "p4-cf-2", "type": "rectangle", "x": 1130, "y": 640, "width": 16, "height": 16, "angle": -0.3, "strokeColor": "#2563eb", "backgroundColor": "#bfdbfe", "fillStyle": "solid", "strokeWidth": 1.5, "strokeStyle": "solid", "roughness": 1, "seed": 382, "opacity": 100, "cornerRadius": 2, "layerId": "l-panel4", "strokeSharpness": "round" },
+        { "id": "p4-cf-3", "type": "rectangle", "x": 1040, "y": 690, "width": 16, "height": 16, "angle": 0.5, "strokeColor": "#16a34a", "backgroundColor": "#bbf7d0", "fillStyle": "solid", "strokeWidth": 1.5, "strokeStyle": "solid", "roughness": 1, "seed": 383, "opacity": 100, "cornerRadius": 2, "layerId": "l-panel4", "strokeSharpness": "round" },
+        { "id": "p4-cf-4", "type": "ellipse", "x": 1110, "y": 730, "width": 20, "height": 20, "angle": 0, "strokeColor": "#d97706", "backgroundColor": "#fde68a", "fillStyle": "solid", "strokeWidth": 1.5, "strokeStyle": "solid", "roughness": 1, "seed": 384, "opacity": 100, "layerId": "l-panel4", "strokeSharpness": "round" },
+        { "id": "p4-cf-5", "type": "ellipse", "x": 740, "y": 680, "width": 20, "height": 20, "angle": 0, "strokeColor": "#7c3aed", "backgroundColor": "#ddd6fe", "fillStyle": "solid", "strokeWidth": 1.5, "strokeStyle": "solid", "roughness": 1, "seed": 385, "opacity": 100, "layerId": "l-panel4", "strokeSharpness": "round" },
+        { "id": "p4-ground", "type": "line", "x": 700, "y": 816, "width": 480, "height": 0, "strokeColor": "#64748b", "strokeWidth": 2.5, "strokeStyle": "solid", "roughness": 1.4, "seed": 386, "opacity": 80, "layerId": "l-panel4", "strokeSharpness": "round" }
+      ]
+    }
+  ]
+}
