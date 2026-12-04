@@ -4,6 +4,7 @@ node_modules/
 
 # ---------- 构建产物 ----------
 dist/
+dist-cli/
 dist-ssr/
 build/
 .next/
@@ -81,3 +82,25 @@ release/
 credentials*.json
 .venv/
 __pycache__/
+
+# --- repo hygiene (auto-added) ---
+node_modules/
+dist/
+out/
+coverage/
+test-results/
+__pycache__/
+.venv/
+*.log
+*.map
+.env
+.env.*
+!.env.example
+release*/win-unpacked/
+*.asar
+.aiedit-public/
+.workbuddy/
+.trae/
+.dd/
+docs/
+
